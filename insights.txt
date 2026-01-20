@@ -1,0 +1,3 @@
+1. Drama and Classical genres generate the highest total revenue among all music genres.
+2. A small number of customers account for a large share of total invoice value.
+3. Some invoices have zero total value, which may indicate promotional or free transactions.

@@ -1,0 +1,26 @@
+CustomerId  FirstName  LastName      InvoiceId  Total   
+          2  Leonie     Köhler                1     0.00 
+          4  Bjørn      Hansen                2     0.00 
+          8  Daan       Peeters               3     0.00 
+         14  Mark       Philips               4  8210.00 
+         23  John       Gordon                5    69.00 
+         37  Fynn       Zimmermann            6     0.00 
+         38  Niklas     Schröder              7     0.00 
+         40  Dominique  Lefebvre              8     8.00 
+         42  Wyatt      Girard                9     9.00 
+         46  Hugh       O'Reilly             10     3.00 
+         52  Emma       Jones                11   202.00 
+          2  Leonie     Köhler               12     0.00 
+         16  Frank      Harris               13  1600.00 
+         17  Jack       Smith                14     1.00 
+         19  Tim        Goyer                15     1.00 
+         21  Kathy      Chase                16   801.00 
+         25  Victor     Stevens              17   319.00 
+         31  Martha     Silk                 18   194.00 
+         40  Dominique  Lefebvre             19     8.00 
+         54  Steve      Murray               20   110.00 
+         55  Mark       Taylor               21   421.00 
+         57  Luis       Rojas                22     0.00 
+         59  Puja       Srivastava           23     3.00 
+          4  Bjørn      Hansen               24     0.00 
+         10  Eduardo    Martins              25     0.00 
